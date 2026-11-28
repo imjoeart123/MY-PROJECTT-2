@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>KCC | Kabankalan Catholic College</title>
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue: #123b70;
+      --gold: #f2b632;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .header {
+      background: white;
+    }
+
+    .sitename {
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    .navmenu a {
+      font-weight: 600;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(18,59,112,.88), rgba(18,59,112,.88)),
+      url('assets/img/hero-bg.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    .program-card {
+      background: white;
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.10);
+      height: 100%;
+      border-bottom: 4px solid var(--gold);
+      transition: .3s;
+    }
+
+    .program-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .program-card i {
+      font-size: 45px;
+      color: var(--blue);
+      margin-bottom: 15px;
+    }
+
+    .program-card h4 {
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    .btn-kcc {
+      display: inline-block;
+      background: var(--blue);
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .btn-kcc:hover {
+      background: var(--gold);
+      color: var(--blue);
+    }
+
+    .about-section {
+      background: #f4f7fb;
+      padding: 70px 0;
+    }
+
+    .footer {
+      background: var(--blue);
+      color: white;
+      padding: 40px 0;
+    }
+
+    .footer h4,
+    .footer p,
+    .footer a {
+      color: white;
+    }
+
+    .footer a {
+      text-decoration: none;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 4px;
+      background: var(--gold);
+      margin: 15px auto;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="header" class="header sticky-top">
+  <div class="container d-flex align-items-center">
+
+    <a href="index.html" class="logo me-auto">
+      <img src="assets/img/kcc-logo.jpg" alt="KCC Logo"><h2 class="sitename">KCC</h2>
+    </a>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="trainers.html">Faculty</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="pricing.html" class="active">Programs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <a href="courses.html" class="btn-getstarted">Explore</a>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <h1>KABANKALAN CATHOLIC COLLEGE</h1>
+    <div class="gold-line"></div>
+
+    <p>Education with Faith, Excellence, and Service.</p>
+
+    <p>
+      Welcome to Kabankalan Catholic College.
+      Discover knowledge, develop your talents,
+      and build a brighter future with us.
+    </p>
+
+    <a href="courses.html" class="btn-kcc">
+      Explore Programs
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-6">
+        <h2>About KCC</h2>
+
+        <p>
+          Kabankalan Catholic College is an educational
+          institution in Kabankalan City, Negros Occidental.
+          It provides learning opportunities that help
+          students develop their knowledge, skills,
+          values, and faith.
+        </p>
+
+        <p>
+          KCC aims to help students become responsible,
+          skilled, and productive members of society.
+        </p>
+
+        <a href="about.html" class="btn-kcc">Read More</a>
+      </div>
+
+      <div class="col-lg-6 text-center mt-4">
+        <img src="assets/img/about.jpg"
+             class="img-fluid rounded"
+             alt="KCC School"
+             onerror="this.style.display='none'">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS SECTION -->
+<section class="section py-5">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Our Academic Programs</h2>
+      <div class="gold-line"></div>
+      <p>Discover your interests and choose your path.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-3 col-md-6">
+        <div class="program-card">
+          <i class="bi bi-laptop"></i>
+          <h4>Information Technology</h4>
+          <p>
+            Develop computer knowledge,
+            programming skills, and
+            technical abilities.
+          </p>
+          <a href="courses.html" class="btn-kcc">Learn More</a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="program-card">
+          <i class="bi bi-briefcase"></i>
+          <h4>Business Administration</h4>
+          <p>
+            Learn business management,
+            entrepreneurship, and
+            leadership skills.
+          </p>
+          <a href="courses.html" class="btn-kcc">Learn More</a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="program-card">
+          <i class="bi bi-book"></i>
+          <h4>Education</h4>
+          <p>
+            Build teaching knowledge
+            and develop skills for
+            future educators.
+          </p>
+          <a href="courses.html" class="btn-kcc">Learn More</a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="program-card">
+          <i class="bi bi-mortarboard"></i>
+          <h4>College Programs</h4>
+          <p>
+            Explore educational
+            opportunities and prepare
+            for your future career.
+          </p>
+          <a href="courses.html" class="btn-kcc">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE KCC -->
+<section class="about-section">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Why Choose KCC?</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-md-4 text-center">
+        <i class="bi bi-book-half"
+           style="font-size:45px;color:#123b70;"></i>
+        <h4>Quality Education</h4>
+        <p>Learning opportunities for academic and personal growth.</p>
+      </div>
+
+      <div class="col-md-4 text-center">
+        <i class="bi bi-heart"
+           style="font-size:45px;color:#123b70;"></i>
+        <h4>Faith and Values</h4>
+        <p>Promoting good values, respect, and responsibility.</p>
+      </div>
+
+      <div class="col-md-4 text-center">
+        <i class="bi bi-people"
+           style="font-size:45px;color:#123b70;"></i>
+        <h4>Student Development</h4>
+        <p>Encouraging students to discover their talents and abilities.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section py-5">
+  <div class="container text-center">
+    <h2>Be Part of KCC!</h2>
+    <div class="gold-line"></div>
+
+    <p>
+      Start your journey towards knowledge,
+      excellence, and a brighter future.
+    </p>
+
+    <a href="contact.html" class="btn-kcc">
+      Contact Us
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <div class="col-lg-6">
+        <h3>Kabankalan Catholic College</h3>
+        <p>Education with Faith, Excellence, and Service.</p>
+        <p>Kabankalan City, Negros Occidental, Philippines</p>
+      </div>
+
+      <div class="col-lg-3">
+        <h4>Quick Links</h4>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About</a></p>
+        <p><a href="courses.html">Programs</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+
+      <div class="col-lg-3">
+        <h4>Follow Us</h4>
+        <a href="https://www.facebook.com/" target="_blank">
+          <i class="bi bi-facebook"></i> Facebook
+        </a>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center">
+      <p>© 2026 Kabankalan Catholic College. All Rights Reserved.</p>
+      <p>Student Website Project</p>
+    </div>
+
+  </div>
+</footer>
+
+<a href="#" id="scroll-top"
+   class="scroll-top d-flex align-items-center justify-content-center">
+  <i class="bi bi-arrow-up-short"></i>
+</a>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

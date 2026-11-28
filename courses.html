@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Programs | Kabankalan Catholic College</title>
+<meta name="description" content="Explore the college programs offered by Kabankalan Catholic College, Inc.">
+<link rel="icon" href="assets/img/kcc-logo.jpg">
+<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/css/main.css" rel="stylesheet">
+<style>
+:root{--kcc-navy:#061b63;--kcc-blue:#123b9b;--kcc-gold:#f2c94c}
+body{background:#f5f7fc;color:#202b42}
+.kcc-header{background:#fff;box-shadow:0 4px 22px #071b4d14}
+.kcc-brand img{width:58px;height:58px;object-fit:contain;border-radius:50%;margin-right:12px}
+.kcc-brand strong{color:var(--kcc-navy);font-size:1rem;line-height:1.2}
+.kcc-nav a{color:#17264a;text-decoration:none;font-weight:600;margin:0 10px}
+.kcc-nav a:hover{color:#bd8c12}
+.program-hero{background:linear-gradient(90deg,#061b63eF,#061b63a6),url('assets/img/kcc-hero-bg.png') center/cover;min-height:300px;display:flex;align-items:center;color:white;padding:65px 0;border-bottom:5px solid var(--kcc-gold)}
+.program-hero h1{font-weight:800;letter-spacing:.5px}.program-hero p{max-width:760px;color:#e8edff}
+.section-intro{color:#63708a;max-width:780px}
+.program-card{height:100%;background:white;border:1px solid #e6eaf3;border-radius:18px;overflow:hidden;box-shadow:0 8px 26px #0a22520b;transition:.25s}
+.program-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px #0a22521a}
+.program-card-top{background:linear-gradient(135deg,#071d68,#1648a8);padding:22px;display:flex;align-items:center;gap:16px;color:white;min-height:112px}
+.program-card-top img{width:66px;height:66px;border-radius:50%;background:#fff;padding:4px;object-fit:contain}
+.program-code{font-size:.76rem;font-weight:800;letter-spacing:1.4px;color:#ffe18a}
+.program-card h3{font-size:1.12rem;font-weight:750;margin:0}
+.program-body{padding:22px}.program-body p{color:#63708a;min-height:72px}
+.program-body a{color:#09266f;font-weight:700;text-decoration:none}
+.program-body a:hover{color:#bd8c12}
+.program-label{font-size:.72rem;text-transform:uppercase;letter-spacing:1px;color:#a17a14;font-weight:800}
+.kcc-footer{background:#061747;color:#eaf0ff;padding:32px 0;margin-top:50px}
+.kcc-footer img{width:58px;height:58px;object-fit:contain;background:white;border-radius:50%;padding:4px}
+@media(max-width:767px){.kcc-nav{padding:12px 0}.kcc-nav a{margin:0 6px;font-size:.9rem}.program-hero{min-height:260px}}
+</style>
+</head>
+<body>
+<header class="kcc-header py-3">
+ <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+  <a class="kcc-brand d-flex align-items-center text-decoration-none" href="index.html"><img src="assets/img/kcc-logo.jpg" alt="Kabankalan Catholic College seal"><strong>KABANKALAN CATHOLIC COLLEGE<br><small class="text-secondary">Catholic Education: Our Identity, Our Mission</small></strong></a>
+  <nav class="kcc-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a href="events.html">Events</a><a href="contact.html">Contact</a></nav>
+ </div>
+</header>
+<main>
+<section class="program-hero"><div class="container"><span class="program-label text-warning">Choose your future</span><h1 class="display-5 mt-2">Academic Programs</h1><p class="lead mb-0">Discover the degree programs and areas of specialization offered at Kabankalan Catholic College, Inc. Find a learning path that matches your interests and career goals.</p></div></section>
+<section class="py-5"><div class="container">
+ <div class="text-center mb-5"><h2 class="fw-bold" style="color:#071d68">Curricular Offerings</h2><p class="section-intro mx-auto">Explore each program below. Select “View course details” to read a short overview and the key areas of learning.</p></div>
+ <div class="row g-4" id="program-grid"></div>
+ <div class="mt-5 p-4 rounded-4 text-center" style="background:#fff;border-left:5px solid #e7bb3d;box-shadow:0 6px 22px #0a22520b">
+  <h3 class="h5 fw-bold" style="color:#071d68">Supplemental Program</h3><p class="mb-1"><strong>18 Units Professional Education</strong></p><p class="mb-0 text-secondary">For non-education bachelor’s degree graduates who wish to take professional education subjects.</p>
+ </div>
+</div></section>
+</main>
+<footer class="kcc-footer"><div class="container d-flex flex-wrap align-items-center justify-content-between gap-3"><div class="d-flex align-items-center gap-3"><img src="assets/img/kcc-logo.jpg" alt="KCC seal"><div><strong>Kabankalan Catholic College, Inc.</strong><br><small>Catholic Education: Our Identity, Our Mission</small></div></div><small>Guanzon Street, Brgy. 1, Kabankalan City, Negros Occidental, Philippines<br>© 2026 Kabankalan Catholic College. All Rights Reserved.</small></div></footer>
+<script>
+const programs = [
+{code:"BEEd",title:"Bachelor of Elementary Education",category:"Teacher Education",desc:"Prepare to teach young learners through child-centered instruction, lesson planning, and supportive classroom practices.",overview:"The program builds the knowledge, values, and practical teaching skills needed to guide pupils in the elementary grades.",learn:["Child and learner development","Teaching strategies for elementary learners","Lesson planning and instructional materials","Classroom management","Assessment of learning"],career:"Elementary school teacher, learning support assistant, tutorial or education program staff."},
+{code:"BECEd",title:"Bachelor of Early Childhood Education",category:"Teacher Education",desc:"Learn how to support the growth, learning, and well-being of infants, toddlers, and young children.",overview:"The program focuses on early childhood development and age-appropriate learning experiences in nurturing environments.",learn:["Early childhood growth and development","Play-based learning","Early language and literacy","Creative activities for young children","Family and community partnership"],career:"Early childhood educator, preschool teacher, childcare or learning center staff."},
+{code:"BSEd-ENG",title:"Bachelor of Secondary Education major in English",category:"Teacher Education",desc:"Develop communication, literature, and language-teaching skills for secondary school learners.",overview:"Students strengthen English proficiency and learn approaches for teaching reading, writing, speaking, and literature.",learn:["English language studies","Literature and literary appreciation","Reading and writing instruction","Oral communication","Assessment in language learning"],career:"Secondary English teacher, language tutor, learning facilitator."},
+{code:"BSEd-FIL",title:"Bachelor of Secondary Education major in Filipino",category:"Teacher Education",desc:"Build expertise in Filipino language, literature, communication, and effective classroom instruction.",overview:"The major develops language proficiency and the ability to teach Filipino and appreciate Philippine literature.",learn:["Wika at gramatikang Filipino","Panitikang Filipino","Pagtuturo ng pagbasa at pagsulat","Komunikasyon","Pagtataya sa pagkatuto"],career:"Secondary Filipino teacher, tutor, learning materials assistant."},
+{code:"BSEd-MATH",title:"Bachelor of Secondary Education major in Mathematics",category:"Teacher Education",desc:"Strengthen mathematical reasoning and learn how to make mathematics understandable to secondary learners.",overview:"Students develop content knowledge and teaching approaches for problem-solving, reasoning, and mathematical applications.",learn:["Algebra and functions","Geometry and measurement","Statistics and probability","Mathematical reasoning","Mathematics teaching strategies"],career:"Secondary mathematics teacher, tutor, academic learning facilitator."},
+{code:"BSEd-SCI",title:"Bachelor of Secondary Education major in Science",category:"Teacher Education",desc:"Explore scientific concepts and inquiry-based teaching for future secondary science educators.",overview:"The major combines foundational science knowledge with laboratory, investigation, and classroom teaching practices.",learn:["Biological and physical sciences","Earth and environmental science","Scientific inquiry","Laboratory learning and safety","Science teaching strategies"],career:"Secondary science teacher, science learning facilitator, educational program staff."},
+{code:"BSEd-VE",title:"Bachelor of Secondary Education major in Values Education",category:"Teacher Education",desc:"Prepare to guide learners in ethical reflection, responsible decision-making, and character development.",overview:"The program develops approaches for teaching values, social responsibility, and respect for diverse communities.",learn:["Foundations of values education","Ethics and moral reasoning","Personal and social development","Community and civic responsibility","Values education strategies"],career:"Secondary values education teacher, student development staff, community education worker."},
+{code:"BPEd",title:"Bachelor of Physical Education",category:"Sports and Wellness",desc:"Develop the knowledge and practical skills to teach movement, physical activity, sports, and healthy living.",overview:"Students study physical education, movement skills, fitness concepts, and the organization of learning activities.",learn:["Foundations of physical education","Movement and sports skills","Fitness and wellness concepts","Sports coaching principles","Physical education lesson planning"],career:"Physical education teacher, sports program assistant, fitness or recreation staff."},
+{code:"ABPhilo",title:"Bachelor of Arts in Philosophy",category:"Arts and Humanities",desc:"Build critical thinking through the study of ideas, logic, ethics, human experience, and society.",overview:"The program encourages careful reasoning, clear communication, and thoughtful analysis of complex questions.",learn:["Logic and critical reasoning","Ethics and moral philosophy","History of philosophical thought","社会 and political philosophy","Research and academic writing"],career:"Research assistant, communication or administrative staff, community program worker."},
+{code:"BSPsych",title:"Bachelor of Science in Psychology",category:"Social Sciences",desc:"Study human behavior and mental processes through psychological concepts, research, and observation.",overview:"Students develop an understanding of behavior, development, personality, and basic psychological research.",learn:["General psychology","Developmental psychology","Social and personality psychology","Psychological assessment concepts","Research methods and statistics"],career:"Human resources assistant, research aide, community support or behavioral services staff."},
+{code:"BSCrim",title:"Bachelor of Science in Criminology",category:"Public Safety",desc:"Explore crime, law enforcement, the justice system, and approaches to public safety and community protection.",overview:"The program introduces criminological theories, criminal justice processes, and professional responsibilities.",learn:["Introduction to criminology","Criminal law and procedure","Law enforcement administration","Forensic and investigative concepts","Correctional administration"],career:"Public safety or security staff, investigation support staff, community corrections aide."},
+{code:"BSA",title:"Bachelor of Science in Accountancy",category:"Business",desc:"Develop skills in accounting, auditing, taxation, and financial reporting for organizations.",overview:"Students learn to prepare, interpret, and communicate financial information while building professional ethics.",learn:["Financial accounting","Management accounting","Auditing principles","Taxation","Accounting information systems"],career:"Accounting staff, audit associate, tax assistant, finance staff."},
+{code:"BSMA",title:"Bachelor of Science in Management Accounting",category:"Business",desc:"Learn to use financial and management information to support planning and business decisions.",overview:"The program emphasizes cost analysis, budgeting, performance measurement, and internal decision support.",learn:["Cost accounting","Budgeting and forecasting","Financial analysis","Management control systems","Business decision-making"],career:"Management accounting staff, budget assistant, cost analyst, finance associate."},
+{code:"BSBA-FM",title:"Bachelor of Science in Business Administration major in Financial Management",category:"Business",desc:"Understand financial planning, investment concepts, banking, and the management of organizational funds.",overview:"Students develop financial analysis and decision-making skills for businesses and other organizations.",learn:["Financial management","Investment fundamentals","Banking and financial institutions","Risk and financial planning","Corporate finance"],career:"Finance assistant, banking staff, credit analyst assistant, financial services associate."},
+{code:"BSBA-MM",title:"Bachelor of Science in Business Administration major in Marketing Management",category:"Business",desc:"Build skills in understanding customers, promoting products, and planning effective marketing activities.",overview:"The major focuses on market research, branding, selling, digital promotion, and customer relationships.",learn:["Marketing principles","Consumer behavior","Market research","Advertising and promotion","Digital marketing and selling"],career:"Marketing assistant, sales associate, customer relations staff, digital marketing assistant."},
+{code:"BSIT",title:"Bachelor of Science in Information Technology",category:"Computing and Technology",desc:"Develop practical skills in programming, web development, databases, networking, and information systems.",overview:"The program builds technical and problem-solving abilities for designing, supporting, and maintaining digital solutions.",learn:["Programming fundamentals","Web and mobile development","Database management","Computer networking","Systems analysis and IT project development"],career:"Web developer, IT support staff, junior programmer, database or network support staff."},
+{code:"BSTM",title:"Bachelor of Science in Tourism Management",category:"Tourism and Hospitality",desc:"Prepare for work in tourism through learning about travel operations, guest services, destinations, and events.",overview:"Students develop service, communication, planning, and management skills for tourism-related organizations.",learn:["Tourism principles and trends","Travel and tour operations","Hospitality and guest services","Tourism marketing","Events and destination management"],career:"Travel consultant, tour coordinator, tourism office staff, reservations or events assistant."}
+];
+const grid=document.getElementById("program-grid");
+programs.forEach((p,i)=>{const col=document.createElement("div");col.className="col-lg-4 col-md-6";col.innerHTML=`<article class="program-card"><div class="program-card-top"><img src="assets/img/kcc-logo.jpg" alt="KCC seal"><div><div class="program-code">${p.code}</div><h3>${p.title}</h3></div></div><div class="program-body"><div class="program-label">${p.category}</div><p class="mt-2">${p.desc}</p><a href="course-details.html?course=${encodeURIComponent(p.code)}">View course details <i class="bi bi-arrow-right"></i></a></div></article>`;grid.appendChild(col);});
+</script>
+</body></html>
